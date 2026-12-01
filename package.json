@@ -24,11 +24,11 @@
     "release:version": "changeset version && node tools/sync-version.ts && pnpm build:data"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@changesets/cli": "^3.0.3",
-    "@types/node": "^24.0.0",
+    "@biomejs/biome": "2.6.9",
+    "@changesets/cli": "^3.1.0",
+    "@types/node": "^26.6.11",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   }
 }
