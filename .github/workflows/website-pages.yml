@@ -76,7 +76,7 @@ jobs:
           SITE_URL: ${{ vars.WEBSITE_SITE_URL || 'https://italian-profanity.eliazavatta.it' }}
           SITE_BASE: ${{ vars.WEBSITE_SITE_BASE || '/' }}
         run: npm run build
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:
           path: website/dist
