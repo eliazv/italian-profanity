@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-01T23:52:07.118Z",
-  "total": 3475,
+  "updatedAt": "2026-12-03T04:59:59.183Z",
+  "total": 3556,
   "npm": {
-    "total": 2506,
-    "through": "2026-11-29"
+    "total": 2579,
+    "through": "2026-12-01"
   },
   "pubDev": {
-    "total": 969,
-    "through": "2026-11-30",
+    "total": 977,
+    "through": "2026-12-02",
     "method": "new-package-30d"
   }
 }

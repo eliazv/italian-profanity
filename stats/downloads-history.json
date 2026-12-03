@@ -247,6 +247,19 @@
         "through": "2026-11-30",
         "method": "new-package-30d"
       }
+    },
+    {
+      "date": "2026-12-03",
+      "total": 3556,
+      "npm": {
+        "total": 2579,
+        "through": "2026-12-01"
+      },
+      "pubDev": {
+        "total": 977,
+        "through": "2026-12-02",
+        "method": "new-package-30d"
+      }
     }
   ]
 }
