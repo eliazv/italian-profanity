@@ -260,6 +260,19 @@
         "through": "2026-12-02",
         "method": "new-package-30d"
       }
+    },
+    {
+      "date": "2026-12-04",
+      "total": 3601,
+      "npm": {
+        "total": 2619,
+        "through": "2026-12-02"
+      },
+      "pubDev": {
+        "total": 982,
+        "through": null,
+        "method": "weekly-history"
+      }
     }
   ]
 }
