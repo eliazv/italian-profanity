@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T16:42:14.873Z",
-  "total": 3823,
+  "updatedAt": "2026-12-09T18:57:07.876Z",
+  "total": 3850,
   "npm": {
-    "total": 2808,
-    "through": "2026-12-06"
+    "total": 2828,
+    "through": "2026-12-07"
   },
   "pubDev": {
-    "total": 1015,
+    "total": 1022,
     "through": null,
     "method": "weekly-history"
   }
