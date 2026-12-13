@@ -377,6 +377,19 @@
         "through": null,
         "method": "weekly-history"
       }
+    },
+    {
+      "date": "2026-12-13",
+      "total": 3909,
+      "npm": {
+        "total": 2863,
+        "through": "2026-12-11"
+      },
+      "pubDev": {
+        "total": 1046,
+        "through": null,
+        "method": "weekly-history"
+      }
     }
   ]
 }
