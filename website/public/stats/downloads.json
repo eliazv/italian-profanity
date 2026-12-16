@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T22:37:28.507Z",
-  "total": 3939,
+  "updatedAt": "2026-12-16T01:09:58.846Z",
+  "total": 3995,
   "npm": {
-    "total": 2884,
-    "through": "2026-12-12"
+    "total": 2940,
+    "through": "2026-12-14"
   },
   "pubDev": {
     "total": 1055,
